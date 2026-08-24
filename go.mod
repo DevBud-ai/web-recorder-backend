@@ -5,8 +5,7 @@ go 1.18
 require (
 	github.com/go-co-op/gocron v1.19.0
 	github.com/go-sql-driver/mysql v1.7.0
-	github.com/gorilla/websocket v1.4.2
-	github.com/jmoiron/sqlx v1.3.5
+	github.com/gorilla/websocket v1.5.3
 	github.com/mattn/go-sqlite3 v1.14.16
 )
 
